@@ -20,6 +20,7 @@ print(validatepositive(a),validatepositive(b))
 n=gcd(a,b)
 print(n)
 #求两个数的最大公约数
+# Version 2: improve code documentation
 
 
 
